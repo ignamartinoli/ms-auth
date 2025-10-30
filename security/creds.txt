@@ -1,0 +1,3 @@
+curl -s -X POST -d "grant_type=password" -d "client_id=bda-client" -d "username=usuario1" -d "password=usuario123" http://localhost:8081/realms/bda-realm/protocol/openid-connect/token | jq .
+
+curl -s -X POST -d "grant_type=password" -d "client_id=bda-client" -d "username=admin1" -d "password=admin123" http://localhost:8081/realms/bda-realm/protocol/openid-connect/token | jq .
